@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio pribadi — perkenalan, keahlian, pendidikan, dan proyek.">
+  <title>Portofolio Pribadi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Beranda"><span class="brand-mark">H</span><span>harun<span class="brand-dot">.</span></span></a>
+    <input class="menu-check" type="checkbox" id="menuToggle"><label class="menu-toggle" for="menuToggle" aria-label="Buka navigasi"><span></span><span></span><span></span></label>
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <!-- <a href="#education" class="nav-link">Education</a>
+      <a href="#experience" class="nav-link">Experience</a> -->
+      <a href="#projects" class="nav-link">Projects</a>
+      <!-- <a href="#certificates" class="nav-link">Certificates</a>
+      <a href="#gallery" class="nav-link">Gallery</a> -->
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PERSONAL PORTFOLIO</p>
+        <h1>Halo, saya <em>Harun.</em><br>Calon kreator digital.</h1>
+        <p class="lead">Saya senang belajar hal baru, mengeksplorasi teknologi, dan membuat sesuatu yang bermanfaat melalui kreativitas.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#projects">Lihat proyek <span>↗</span></a>
+          <a class="text-link" href="#about">Kenali saya <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="status-dot"></span> Terus belajar · Terus berkembang</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-ring"></div>
+        <div class="portrait-card">
+          <div class="portrait-placeholder"><img src="foto-harun.webp" alt="Foto Harun"></div>
+          <div class="portrait-caption"><span>CREATIVE MINDSET</span><b>Belajar • Berkarya • Bertumbuh</b></div>
+        </div>
+        <div class="floating-tag tag-one">✳ Curious learner</div>
+        <div class="floating-tag tag-two">Based in Indonesia ↗</div>
+        <span class="hero-spark">✳</span>
+      </div>
+      <div class="hero-index">01 <span>—</span> 09</div>
+    </section>
+
+    <section class="page section-page" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>Di balik layar,<br><em>ini cerita saya.</em></h2></div>
+      <div class="about-grid">
+        <div class="about-stamp">HELLO<br><span>THERE!</span><small>✳</small></div>
+        <div class="about-copy"><p class="large-copy">Saya adalah pribadi yang memiliki rasa ingin tahu tinggi dan semangat untuk terus berkembang.</p><p>Saat ini saya sedang memperluas pengetahuan, terutama dalam bidang teknologi dan pengembangan web. Saya percaya bahwa proses kecil yang dilakukan secara konsisten dapat menghasilkan sesuatu yang besar.</p><p>Portofolio ini menjadi tempat untuk memperkenalkan diri, menyimpan perjalanan belajar, dan menampilkan karya yang telah saya buat.</p><div class="mini-facts"><div><b>01</b><span>Selalu ingin belajar</span></div><div><b>02</b><span>Menyukai tantangan</span></div><div><b>03</b><span>Berorientasi pada proses</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="page section-page" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / WHAT I DO</p><h2>Hal yang sedang<br><em>saya kembangkan.</em></h2></div>
+      <p class="section-intro">Beberapa kemampuan yang saya pelajari dan terus latih melalui praktik.</p>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="card-number">01</span><div class="skill-icon">⌘</div><h3>HTML</h3><p>Menyusun struktur halaman web yang rapi dan mudah dipahami.</p><div class="skill-track"><span style="width:78%"></span></div><small>Dasar hingga menengah</small></article>
+        <article class="skill-card"><span class="card-number">02</span><div class="skill-icon">✳</div><h3>CSS</h3><p>Mengatur tampilan, tata letak, warna, dan responsivitas.</p><div class="skill-track"><span style="width:68%"></span></div><small>Terus berlatih</small></article>
+        <article class="skill-card"><span class="card-number">03</span><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Membuat halaman web menjadi interaktif dan dinamis.</p><div class="skill-track"><span style="width:48%"></span></div><small>Dalam proses belajar</small></article>
+        <article class="skill-card"><span class="card-number">04</span><div class="skill-icon"><span id="react">⚛</span></div><h3>Reack</h3><p>Membangun antarmuka web interaktif menggunakan komponen yang dinamis dan dapat digunakan kembali.</p><div class="skill-track"><span style="width:55%"></span></div><small>Dalam proses belajar</small></article>
+      </div>
+      <p class="tiny-note">* Indikator kemampuan bersifat ilustratif dan dapat kamu ubah sesuai kemampuan sebenarnya.</p>
+    </section>
+
+    <!-- <section class="page section-page" id="education">
+      <div class="section-heading"><p class="eyebrow">03 / EDUCATION</p><h2>Perjalanan<br><em>pendidikan.</em></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-year">SAAT INI</div><div class="timeline-marker"></div><div class="timeline-content"><span class="pill">PENDIDIKAN</span><h3>HSI Boarding School</h3><p>Fokus pada pembelajaran, pengembangan karakter, dan peningkatan kemampuan diri.</p><small>Indonesia</small></div></article>
+        <article class="timeline-item"><div class="timeline-year">SEBELUMNYA</div><div class="timeline-marker"></div><div class="timeline-content"><span class="pill">PENDIDIKAN</span><h3>raudhatul hufaz asy-syafik</h3><p>Tambahkan nama sekolah, tahun, dan pengalaman belajar sebelumnya di bagian ini.</p><small>Silakan sesuaikan</small></div></article>
+      </div>
+    </section> -->
+
+    <!-- <section class="page section-page" id="experience">
+      <div class="section-heading"><p class="eyebrow">04 / EXPERIENCE</p><h2>Pengalaman yang<br><em>membentuk saya.</em></h2></div>
+      <div class="experience-panel"><div class="experience-big">∞</div><div><span class="pill">LEARNING JOURNEY</span><h3>Belajar melalui proses</h3><p>Setiap latihan, tugas, dan proyek menjadi kesempatan untuk mencoba hal baru. Bagian ini dapat diisi dengan pengalaman organisasi, kepanitiaan, kegiatan sekolah, atau pengalaman magang.</p><a href="#projects" class="text-link">Lihat karya saya ↗</a></div></div>
+      <div class="experience-bottom"><div><b>01</b><span>Eksplorasi ide</span></div><div><b>02</b><span>Praktik langsung</span></div><div><b>03</b><span>Evaluasi dan berkembang</span></div></div>
+    </section> -->
+
+    <section class="page section-page" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Beberapa hal yang<br><em>pernah saya buat.</em></h2></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-visual visual-three"><span>01</span><div class="mock-app"><b>MY<br>PROJECT</b><small>Hasil saya</small></div></div><div class="project-info"><div><h3>Proyek IT</h3><p>Tempat menampilkan proyek aplikasi lainnya.</p></div><span class="project-arrow"><button><a href="http://127.0.0.1:5502/tugas-it.html">↗</a></button></span></div></article>
+        <article class="project-card"><div class="project-visual visual-three"><span>02</span><div class="mock-app"><b>Al-qur'an</b><small>Hafalan saya</small></div></div><div class="project-info"><div><h3>Proyek Tahfiz</h3><p>Kumpulan video setoran.</p></div><span class="project-arrow"><button><a href="http://127.0.0.1:5502/tahfidz.html">↗</a></button></span></div></article>
+        <article class="project-card"><div class="project-visual visual-three"><span>02</span><div class="mock-app"><b>ABY</b><small>Proses saya</small></div></div><div class="project-info"><div><h3>Proyek B.arab</h3><p>Kumpulan latihan kecil untuk mengasah kemampuan B.arab.</p></div><span class="project-arrow"><button><a href="http://127.0.0.1:5502/tugas-b.arab.html">↗</a></button></span></div></article>
+        <article class="project-card"><div class="project-visual visual-three"><span>04</span><div class="mock-app"><b>Kamus<br>ingris</b><small>Pendapatan saya</small></div></div><div class="project-info"><div><h3>Proyek B.ingris</h3><p>Kumpulan latihan kecil untuk mengasah kemampuan coding.</p></div><span class="project-arrow"><button><a href="http://127.0.0.1:5502/tugas-b.ingris.html">↗</a></button></span></div></article>
+      </div>
+    </section>
+
+    <!-- <section class="page section-page" id="certificates">
+      <div class="section-heading"><p class="eyebrow">06 / CERTIFICATES</p><h2>Setiap pencapaian<br><em>punya cerita.</em></h2></div>
+      <div class="certificate-grid">
+        <article class="certificate"><div class="certificate-top"><span>✳</span><small>CERTIFICATE OF ACHIEVEMENT</small></div><div class="certificate-body"><p>Dengan bangga diberikan kepada</p><h3>Nama Kamu</h3><span>Atas partisipasi dalam kegiatan atau pelatihan.</span></div><div class="certificate-bottom"><span>2026</span><b>✦</b><span>ORGANISASI</span></div></article>
+        <article class="certificate certificate-muted"><div class="certificate-top"><span>✳</span><small>COURSE CERTIFICATE</small></div><div class="certificate-body"><p>Dengan bangga diberikan kepada</p><h3>Nama Kamu</h3><span>Atas penyelesaian kursus atau pembelajaran.</span></div><div class="certificate-bottom"><span>2026</span><b>✦</b><span>PLATFORM</span></div></article>
+      </div>
+      <p class="tiny-note">Template ilustrasi — ganti dengan sertifikat asli milikmu.</p>
+    </section> -->
+
+    <!-- <section class="page section-page" id="gallery">
+      <div class="section-heading"><p class="eyebrow">07 / GALLERY</p><h2>Potongan kecil<br><em>dari perjalanan.</em></h2></div>
+      <p class="section-intro">Tambahkan foto kegiatan, proses belajar, atau momen berkesan di sini.</p>
+      <div class="gallery-grid">
+        <div class="gallery-tile gallery-a"><span>01</span><b>LEARN</b><small>Belajar hal baru</small></div>
+        <div class="gallery-tile gallery-b"><span>02</span><b>CREATE</b><small>Mencoba ide</small></div>
+        <div class="gallery-tile gallery-c"><span>03</span><b>GROW</b><small>Terus berkembang</small></div>
+        <div class="gallery-tile gallery-d"><span>04</span><b>EXPLORE</b><small>Jelajahi kemungkinan</small></div>
+      </div>
+    </section> -->
+
+    <section class="page section-page contact-page" id="contact">
+      <div class="section-heading"><p class="eyebrow">08 / GET IN TOUCH</p><h2>Mari mulai<br><em>sebuah percakapan.</em></h2></div>
+      <div class="contact-grid">
+        <div class="contact-copy"><p class="large-copy">Punya ide, pertanyaan, atau ingin berkolaborasi?</p><p>Kirim pesan melalui formulir ini. Saya akan senang mendengar kabar darimu.</p><div class="contact-detail"><span>EMAIL</span><b>emailkamu@example.com</b></div><div class="contact-detail"><span>LOKASI</span><b>Indonesia</b></div></div>
+        <form class="contact-form" action="mailto:emailkamu@example.com" method="post" enctype="text/plain"><label>Nama<input type="text" name="Nama" placeholder="Nama kamu" required></label><label>Email<input type="email" name="Email" placeholder="nama@email.com" required></label><label>Pesan<textarea name="Pesan" rows="4" placeholder="Tulis pesan kamu..." required></textarea></label><button class="btn btn-dark" type="submit">Kirim pesan <span>↗</span></button><p class="form-note">Formulir ini menggunakan aplikasi email di perangkatmu. Ganti emailkamu@example.com dengan alamat email milikmu.</p></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">H</span><span>harun<span class="brand-dot">.</span></span></a><p>Dibuat dengan semangat untuk terus berkembang.</p><a href="#home" class="back-top">Kembali ke atas ↑</a><small>© 2026 Harun. All rights reserved.</small></footer>
+</body>
+</html>
